@@ -509,7 +509,7 @@ function sizeTable(type = 'hoodie') {
 function newsletterBlock() {
   const sub = store.get('sub', false);
   return `<div class="nl"><div><h3>${t('nl_title')}</h3><p>${t('nl_txt')}</p><p class="countdown">${t('drop_in')} <b class="cd"></b></p></div>${sub
-    ? `<p class="nl-code">${t('nl_ok')} <span class="code">ONI10</span></p>`
+    ? `<p class="nl-code">${t('nl_ok')} <span class="code">RWAFA10</span></p>`
     : `<form data-form="nl" class="nl-form" novalidate><input type="email" name="email" placeholder="${t('nl_ph')}" aria-label="${t('email')}" required autocomplete="email"><button class="btn btn-yellow">${t('nl_btn')}</button></form>`}</div>`;
 }
 
@@ -607,7 +607,7 @@ function footer() {
   <div class="ftr-grid dk">
     <div><p class="ftr-tag">${t('footer_tag')}</p>
       <h4>${t('nl_title')}</h4>
-      ${sub ? `<p class="nl-code">${t('nl_ok')} <span class="code">ONI10</span></p>` : `<form data-form="nl" class="ftr-nl" novalidate><input type="email" name="email" placeholder="${t('nl_ph')}" aria-label="${t('email')}" required autocomplete="email"><button class="btn btn-red">${t('nl_btn')}</button></form>`}
+      ${sub ? `<p class="nl-code">${t('nl_ok')} <span class="code">RWAFA10</span></p>` : `<form data-form="nl" class="ftr-nl" novalidate><input type="email" name="email" placeholder="${t('nl_ph')}" aria-label="${t('email')}" required autocomplete="email"><button class="btn btn-red">${t('nl_btn')}</button></form>`}
       <div class="pay-icons" aria-label="${t('secure')}"><span>VISA</span><span>MASTERCARD</span><span>APPLE PAY</span><span>PAYPAL</span></div>
     </div>
     <div><h4>${t('shop')}</h4><ul><li><a href="#/shop/arc1">${t('col_arc1')}</a></li><li><a href="#/shop/arc2">${t('col_arc2')}</a></li><li><a href="#/shop/ess">${t('col_ess')}</a></li><li><a href="#/shop/tee">${t('type_tee')}</a></li><li><a href="#/shop/socks">${t('type_socks')}</a></li><li><a href="#/shop">${t('all')}</a></li></ul></div>
@@ -1217,9 +1217,9 @@ const FORMS = {
     store.set('sub', true);
     // TODO production: send the address to your newsletter provider (Klaviyo, Brevo, Mailchimp…)
     const inPop = !!f.closest('.nl-pop');
-    if (inPop) $('.nl-pop').innerHTML = `<button class="modal-x" data-act="close" aria-label="${t('close')}">×</button><h3>${t('nl_ok')}</h3><p><span class="code">ONI10</span></p>`;
+    if (inPop) $('.nl-pop').innerHTML = `<button class="modal-x" data-act="close" aria-label="${t('close')}">×</button><h3>${t('nl_ok')}</h3><p><span class="code">RWAFA10</span></p>`;
     renderChrome(); if (!inPop) rerender();
-    toast(`${t('nl_ok')} ONI10`);
+    toast(`${t('nl_ok')} RWAFA10`);
   },
   promo(f) {
     const code = f.code.value.trim().toUpperCase();
